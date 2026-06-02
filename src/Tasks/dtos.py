@@ -13,6 +13,7 @@ class ResponseTasks(BaseModel):
     name:str
     description:str
     is_completed:bool=False
+    user_id:int
     
 class UpdatedTasks(BaseModel):
     name: Optional[str] = None

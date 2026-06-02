@@ -1,4 +1,4 @@
-from sqlalchemy import Column,Integer,String,Boolean
+from sqlalchemy import Column,Integer,String,Boolean,ForeignKey
 from src.Utils.db import Base
 
 class UserTabb(Base):
@@ -9,6 +9,7 @@ class UserTabb(Base):
     username=Column(String, nullable=False)
     hashPassword=Column(String, nullable=False)
     email=Column(String)
+    
     
 
     
